@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Vedant 👋
 
-<!--
-**vedantr4751o/vedantr4751o** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student developer who enjoys building practical tools for learning and the web. I'm interested in AI and in making complex choices easier to explore.
 
-Here are some ideas to get you started:
+## Featured work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Pathwise VMax](https://github.com/vedantr4751o/pathwise-vmax)** — a CSE and IT career explorer with skill assessments and learning plans. [Try it live](https://pathwise-vmax.onrender.com/).
+- **[Web Utility Apps](https://github.com/vedantr4751o/web-utility-apps)** — a collection of tools for students and developers.
+- **[Student Grade Calculator](https://github.com/vedantr4751o/student-grade-calculator)** — a Python command-line tool for grades and CGPA.
+- **[Portfolio Website](https://github.com/vedantr4751o/portfolio-website)** — my personal editorial portfolio.
+
+## Tools I use
+
+JavaScript · React · HTML · CSS · Tailwind CSS · Python
+
+Explore my repositories below, or start with [Pathwise VMax](https://pathwise-vmax.onrender.com/).
